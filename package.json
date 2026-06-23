@@ -1,6 +1,6 @@
 {
   "name": "@se-oss/glob-parser",
-  "version": "0.0.0",
+  "version": "1.0.0",
   "description": "High-performance parser and lexer for glob patterns",
   "keywords": [
     "glob",
